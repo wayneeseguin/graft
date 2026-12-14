@@ -1,5 +1,7 @@
 # Graft
 
+> **Graft has moved.** Development continues at [fivetwenty-io/graft](https://github.com/fivetwenty-io/graft), and the documentation is at [fivetwenty.io/graft](https://fivetwenty.io/graft/). This repository is kept for reference and is no longer updated.
+
 Grafting YAML Trees for plentiful fruits 🤪
 
 ```
